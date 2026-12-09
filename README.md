@@ -11,7 +11,7 @@ and product-specific configuration.
 |---|---|
 | [WIN-PiHAT-2NT-2PT-2TH-2x1W](./WIN-PiHAT-2NT-2PT-2TH-2x1W/) | Terminal sensor test for 2 NTC, 2 RTD, 2 thermocouple and 2 × 1-Wire channels |
 
-More PiHAT folders can be added as their test utilities become available.
+More PiHAT folders will be added as their test utilities become available.
 
 ## General
 
